@@ -3,6 +3,8 @@
 # ignorePatterns は既定値（private, templates, .obsidian）のまま。
 extends: default
 configuration:
+  pageTitle: テスト用のサイト
+  locale: ja-JP
   baseUrl: daisuke999.github.io/obsidian-publishing-test-vault
 plugins:
   - source: "@quartz-community/obsidian-flavored-markdown"
