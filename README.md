@@ -51,6 +51,7 @@ obsidian-publishing-test-vault/   ← vault（GitHubのリポジトリ）
 - **Obsidian Publish：** このvaultをそのまま使う。`blog/` の中のノートと画像を公開に選び、トップページに `blog/index.md` を設定する
 - **Quartz：** [Quartz GitHub Action](https://quartz.jzhao.xyz/github-action)（`quartz-community/action@v1`）で公開する。このvaultをそのままGitHubのリポジトリ（`daisuke999/obsidian-publishing-test-vault`）にし、`main` にpushするとActionsが `blog/` をビルドして https://daisuke999.github.io/obsidian-publishing-test-vault/ に公開する。手元にQuartz本体は要らない
   - Quartzのバージョンは `deploy.yml` の `quartz-version` で5.5.0に固定している
+  - サイト名は `quartz.config.yaml` の `pageTitle` で「テスト用のサイト」、言語は `locale` で `ja-JP`（日本語）にしている。書かないと既定値になり、サイト名は「Quartz 5」、検索の入力欄などの表示は英語になる
   - `private/` は `.gitignore` で除外しているので、リポジトリにもサイトにも入らない。`README.md` と `.obsidian/` はリポジトリには入るが、`blog/` の外なのでサイトには出ない
   - `blog/posts/下書き.md` はリポジトリには入る（公開リポジトリなのでGitHub上では読める）が、`draft: true` でサイトからは外れる
   - 普通の `git add`・`git commit`・`git push` で更新する（`npx quartz sync` は使わない）
