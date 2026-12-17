@@ -1,0 +1,15 @@
+{
+	"nodes":[
+		{"id":"a1b2c3d4e5f60001","type":"text","text":"## ノートを公開する\n\n3つの方法で、同じノートを公開して比べる","x":-460,"y":-80,"width":320,"height":160,"color":"4"},
+		{"id":"a1b2c3d4e5f60002","type":"text","text":"**Obsidian Publish**\n\n有料・公式","x":0,"y":-260,"width":240,"height":120,"color":"6"},
+		{"id":"a1b2c3d4e5f60003","type":"text","text":"**Quartz**\n\n無料・構築が必要","x":0,"y":-60,"width":240,"height":120,"color":"5"},
+		{"id":"a1b2c3d4e5f60004","type":"text","text":"**Nekote Blog**\n\n無料・プラグイン","x":0,"y":140,"width":240,"height":120,"color":"3"},
+		{"id":"a1b2c3d4e5f60005","type":"file","file":"blog/posts/読書メモ.md","x":360,"y":-260,"width":400,"height":520}
+	],
+	"edges":[
+		{"id":"e1b2c3d4e5f60001","fromNode":"a1b2c3d4e5f60001","fromSide":"right","toNode":"a1b2c3d4e5f60002","toSide":"left"},
+		{"id":"e1b2c3d4e5f60002","fromNode":"a1b2c3d4e5f60001","fromSide":"right","toNode":"a1b2c3d4e5f60003","toSide":"left"},
+		{"id":"e1b2c3d4e5f60003","fromNode":"a1b2c3d4e5f60001","fromSide":"right","toNode":"a1b2c3d4e5f60004","toSide":"left"},
+		{"id":"e1b2c3d4e5f60004","fromNode":"a1b2c3d4e5f60003","fromSide":"right","toNode":"a1b2c3d4e5f60005","toSide":"left","label":"ノートの例"}
+	]
+}
