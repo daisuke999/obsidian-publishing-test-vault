@@ -23,7 +23,7 @@ plugins:
   - source: '@quartz-themes/core'
     enabled: true
     options:
-      theme: '80s-neon'
+      theme: 'atom'
   - source: '@quartz-community/obsidian-plugin-excalidraw'
     enabled: true
     options:
