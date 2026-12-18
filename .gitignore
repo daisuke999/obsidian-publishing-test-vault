@@ -10,3 +10,6 @@ private/
 
 # 作業用の引き継ぎメモ
 HANDOFF-*.md
+
+# ローカルでのプレビュー用（scripts/preview.sh がQuartzをダウンロードする場所）
+.quartz-preview/

@@ -12,6 +12,7 @@ obsidian-publishing-test-vault/   ← vault（GitHubのリポジトリ）
 ├── quartz.config.yaml            ← Quartzの設定（既定値から変えた内容だけ）
 ├── quartz.lock.json              ← Quartzのプラグインのバージョンの固定
 ├── .github/workflows/deploy.yml  ← QuartzでビルドしてGitHub Pagesに公開する
+├── scripts/preview.sh            ← Quartzのサイトを手元でプレビューする
 ├── blog/                         ← 公開する範囲（Nekote BlogとQuartzのコンテンツルート）
 │   ├── index.md                  ← QuartzとPublishのトップページ（Nekote Blogは読まない）
 │   ├── posts/                    ← 比べるノート
@@ -55,6 +56,7 @@ obsidian-publishing-test-vault/   ← vault（GitHubのリポジトリ）
   - `private/` は `.gitignore` で除外しているので、リポジトリにもサイトにも入らない。`README.md` と `.obsidian/` はリポジトリには入るが、`blog/` の外なのでサイトには出ない
   - `blog/posts/下書き.md` はリポジトリには入る（公開リポジトリなのでGitHub上では読める）が、`draft: true` でサイトからは外れる
   - 普通の `git add`・`git commit`・`git push` で更新する（`npx quartz sync` は使わない）
+  - 手元でプレビューするには `./scripts/preview.sh` を実行し、http://localhost:8080/ を開く（止めるときは `Ctrl + C`）。`deploy.yml` の `quartz-version` と同じQuartzを `.quartz-preview/`（`.gitignore` で除外。約360MB）にダウンロードして、Actionsと同じように `blog/` をビルドする。ファイルを保存すると自動で作り直される。表示されるのは手元のファイルの状態で、公開中のサイトとは限らない。Node.js 22.22以降が必要
 - **Nekote Blog：** プラグインで接続し、コンテンツルートに `blog` を選ぶ。`posts/` のノートが記事になる
 
 ## 事前の準備
