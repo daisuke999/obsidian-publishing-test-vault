@@ -7,7 +7,7 @@ configuration:
   locale: ja-JP
   baseUrl: daisuke999.github.io/obsidian-publishing-test-vault
 plugins:
-  - source: "@quartz-community/obsidian-flavored-markdown"
+  - source: '@quartz-community/obsidian-flavored-markdown'
     options:
       comments: true
       highlight: true
@@ -20,11 +20,11 @@ plugins:
       enableVideoEmbed: true
       foldHeadings: true
       foldLists: true
-  - source: "@quartz-themes/core"
+  - source: '@quartz-themes/core'
     enabled: true
     options:
-      theme: default
-  - source: "@quartz-community/obsidian-plugin-excalidraw"
+      theme: minimal
+  - source: '@quartz-community/obsidian-plugin-excalidraw'
     enabled: true
     options:
       enableInteraction: true
