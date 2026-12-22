@@ -308,9 +308,9 @@ git push
 
 | このvaultにあるもの | 初めて公開するときは |
 | --- | --- |
-| `quartz.lock.json` | 要らない。追加したプラグインのバージョンを固定するファイルで、初期の設定だけなら出番がない |
-| `quartz.config.yaml` の `plugins:` | 要らない。Obsidianの記法の明示、テーマ、Excalidraw、最近の記事は、必要になってから足せばよい |
+| `quartz.config.yaml` の `plugins:` | 要らない。見出しとリストの折りたたみ、最近の記事は、必要になってから足せばよい |
 | `scripts/preview.sh`、`.quartz-preview/` | 要らない。手元でプレビューするためのもので、Node.jsが必要になる |
+| `docs/archive/` の設定ファイル | 要らない。テーマやExcalidrawを入れていたときの設定の控え |
 | リポジトリに入っている `.obsidian/` | 外すほうが安全（手順2） |
 
 ### 記事の下書きと合わせて見たいところ

@@ -1,0 +1,44 @@
+# Quartz の既定値（quartz.config.default.yaml）から変えた内容だけを書く。
+# ビルドは .github/workflows/deploy.yml の quartz-community/action が行う。
+# ignorePatterns は既定値（private, templates, .obsidian）のまま。
+extends: default
+configuration:
+  pageTitle: obsidian-publishing-comparison
+  locale: ja-JP
+  baseUrl: daisuke999.github.io/obsidian-publishing-test-vault
+plugins:
+  - source: '@quartz-community/obsidian-flavored-markdown'
+    options:
+      comments: true
+      highlight: true
+      wikilinks: true
+      callouts: true
+      mermaid: true
+      parseTags: true
+      parseBlockReferences: true
+      enableYouTubeEmbed: true
+      enableVideoEmbed: true
+      foldHeadings: true
+      foldLists: true
+  - source: '@quartz-themes/core'
+    enabled: true
+    options:
+      theme: default
+  - source: '@quartz-community/obsidian-plugin-excalidraw'
+    enabled: true
+    options:
+      enableInteraction: true
+      darkMode: auto
+      exportPadding: 20
+    order: 50
+  # トップページの本文の下に、新しい記事の一覧を出す
+  - source: '@quartz-community/recent-notes'
+    enabled: true
+    options:
+      title: 最近の記事
+      limit: 5
+      hideFolderPages: true # トップページ自身とフォルダのページを、一覧から除く
+      hideTagPages: true # タグのページを、一覧から除く
+    layout:
+      position: afterBody
+      condition: is-index # トップページだけに出す

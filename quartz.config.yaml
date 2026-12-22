@@ -7,30 +7,11 @@ configuration:
   locale: ja-JP
   baseUrl: daisuke999.github.io/obsidian-publishing-test-vault
 plugins:
+  # 見出しとリストを折りたためるようにする（既定値ではオフ）
   - source: '@quartz-community/obsidian-flavored-markdown'
     options:
-      comments: true
-      highlight: true
-      wikilinks: true
-      callouts: true
-      mermaid: true
-      parseTags: true
-      parseBlockReferences: true
-      enableYouTubeEmbed: true
-      enableVideoEmbed: true
       foldHeadings: true
       foldLists: true
-  - source: '@quartz-themes/core'
-    enabled: true
-    options:
-      theme: default
-  - source: '@quartz-community/obsidian-plugin-excalidraw'
-    enabled: true
-    options:
-      enableInteraction: true
-      darkMode: auto
-      exportPadding: 20
-    order: 50
   # トップページの本文の下に、新しい記事の一覧を出す
   - source: '@quartz-community/recent-notes'
     enabled: true
