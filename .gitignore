@@ -13,3 +13,6 @@ HANDOFF-*.md
 
 # ローカルでのプレビュー用（scripts/preview.sh がQuartzをダウンロードする場所）
 .quartz-preview/
+
+# Nekote Blogのプラグインの接続情報（ブログや端末のID）
+.obsidian/plugins/nekote-blog/data.json
