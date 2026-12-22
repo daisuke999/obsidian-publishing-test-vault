@@ -1,0 +1,24 @@
+{
+  "apiEnvironment": "production",
+  "devMode": false,
+  "connection": {
+    "blog": {
+      "id": "5c8d6b51-559c-4168-8ae5-16077bd9ac4b",
+      "title": "Obsidian公開方法比較",
+      "subdomain": "obsidian-pubslishing-comparison"
+    },
+    "device": {
+      "id": "b406ac7d-a2f3-46ca-bba7-589ed89dc5e8",
+      "name": "Obsidian (Desktop)"
+    }
+  },
+  "vaultId": "Ykd_yoTVqRATV4sxGdtiYg",
+  "contentRoot": "blog",
+  "autoInsertFrontmatter": true,
+  "imageImportFolder": "blog/images",
+  "lastPush": {
+    "revision": 1,
+    "manifestHash": "4d59d8ab474d0c286c2946883a218e64d5c58f5a147a34ce14224909b8e061b8",
+    "syncedAt": "2026-12-22T07:47:51.998Z"
+  }
+}

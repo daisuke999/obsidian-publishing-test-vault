@@ -3,7 +3,7 @@
 # ignorePatterns は既定値（private, templates, .obsidian）のまま。
 extends: default
 configuration:
-  pageTitle: テスト用のサイト
+  pageTitle: obsidian-publishing-comparison
   locale: ja-JP
   baseUrl: daisuke999.github.io/obsidian-publishing-test-vault
 plugins:
@@ -23,7 +23,7 @@ plugins:
   - source: '@quartz-themes/core'
     enabled: true
     options:
-      theme: 'atom'
+      theme: default
   - source: '@quartz-community/obsidian-plugin-excalidraw'
     enabled: true
     options:

@@ -1,0 +1,76 @@
+/* 設定画面の補助スタイル。Obsidianのテーマ変数だけを使う */
+.nekote-blog-description {
+  color: var(--text-muted);
+  font-size: var(--font-ui-small);
+}
+
+/* 承認用のuser code。読み違えを防ぐため大きく等幅で出す */
+.nekote-blog-user-code {
+  font-family: var(--font-monospace);
+  font-size: 2em;
+  letter-spacing: 0.15em;
+  text-align: center;
+  padding: var(--size-4-4);
+  margin-bottom: var(--size-4-4);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  background-color: var(--background-secondary);
+  user-select: text;
+}
+
+/* 確認・結果モーダルのpath一覧。長いpathでモーダルが横に伸びないよう折り返す */
+.nekote-blog-list {
+  margin: 0 0 var(--size-4-2);
+  padding-left: var(--size-4-4);
+}
+
+.nekote-blog-list li {
+  overflow-wrap: anywhere;
+}
+
+.nekote-blog-conversions {
+  list-style: none;
+  padding-inline-start: 0;
+  overflow-wrap: anywhere;
+}
+
+.nekote-blog-conversions .nekote-blog-description {
+  margin-block: var(--size-4-1);
+}
+
+.nekote-blog-section {
+  margin-bottom: var(--size-4-2);
+}
+
+.nekote-blog-section > summary {
+  cursor: pointer;
+}
+
+.nekote-blog-issue-error {
+  color: var(--text-error);
+}
+
+/* プロパティ欄の直下へDOM注入する画像選択ボタン行（src/ui/properties-actions.ts） */
+.nekote-blog-property-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--size-4-2);
+  margin-top: var(--size-2-3);
+}
+
+.nekote-blog-property-action {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--size-2-2);
+  font-size: var(--font-ui-small);
+  color: var(--text-muted);
+}
+
+.nekote-blog-property-action .svg-icon {
+  --icon-size: var(--icon-xs);
+}
+
+/* プロパティ欄を畳んだらボタンも隠す（`.is-collapsed`は内部クラスで無保証） */
+.metadata-container.is-collapsed .nekote-blog-property-actions {
+  display: none;
+}
