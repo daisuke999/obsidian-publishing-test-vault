@@ -336,7 +336,7 @@ flowchart LR
 
 ## 7. ブログの見た目を変えるには
 
-詳しくは「[[Quartzで見た目を変える方法]]」にまとめています。ここでは要点だけを紹介します。
+詳しくは、nekote-blog-roadmap の「[Quartzでブログの見た目を変える方法と特徴](https://github.com/daisuke999/nekote-blog-roadmap/blob/main/roadmap/research/quartz-appearance-customization.md)」（非公開リポジトリ）にまとめています。ここでは要点だけを紹介します。
 
 ### 見た目は「設定ファイルに書いて、送る」で変える
 
