@@ -31,3 +31,14 @@ plugins:
       darkMode: auto
       exportPadding: 20
     order: 50
+  # トップページの本文の下に、新しい記事の一覧を出す
+  - source: '@quartz-community/recent-notes'
+    enabled: true
+    options:
+      title: 最近の記事
+      limit: 5
+      hideFolderPages: true # トップページ自身とフォルダのページを、一覧から除く
+      hideTagPages: true # タグのページを、一覧から除く
+    layout:
+      position: afterBody
+      condition: is-index # トップページだけに出す
